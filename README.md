@@ -54,8 +54,12 @@
 
 ## Авторы и источники
 
-Основу классификации подготовил [Buster Benson](https://busterbenson.com/piles/cognitive-biases/), визуальную концепцию — [John M. (jm3)](https://gist.github.com/jm3/32175bc006a2ce05abd067468e4fa26c). Геометрия и порядок следуют [векторной адаптации TilmannR](https://commons.wikimedia.org/wiki/File:Cognitive_bias_codex_en.svg). Русскоязычный визуальный и терминологический ориентир — [Alexey Ezhikov, Alexander Obraz и Oleksii Karachynskyi](https://commons.wikimedia.org/wiki/File:Cognitive_biases_diagram_RU.png). Интерактивное поведение и интерфейс подготовлены SciTopus.
+Оригинал — Cognitive Bias Codex: классификацию и описания подготовил [Buster Benson](https://busterbenson.com/piles/cognitive-biases/), дизайн схемы — [John M. (jm3)](https://gist.github.com/jm3/32175bc006a2ce05abd067468e4fa26c). Геометрия и порядок следуют [векторной адаптации TilmannR](https://commons.wikimedia.org/wiki/File:Cognitive_bias_codex_en.svg). Русскоязычный визуальный и терминологический ориентир — [Alexey Ezhikov, Alexander Obraz и Oleksii Karachynskyi](https://commons.wikimedia.org/wiki/File:Cognitive_biases_diagram_RU.png).
+
+SciTopus подготовил интерактивный интерфейс, вращение, поиск и карточки. Авторство исходной схемы и её адаптаций сохраняется за их авторами.
 
 ## Использование
 
-Исходная схема распространяется на условиях указания авторов и сохранения тех же условий для производных работ. Отдельные пояснения могут иметь дополнительные ограничения; для них нужно сохранять указанные в проекте условия. Адаптацию SciTopus можно использовать с указанием SciTopus и ссылкой на репозиторий при соблюдении прав исходных авторов.
+Схема Cognitive Bias Codex и её переработки распространяются по [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): нужно указать авторов, ссылку на лицензию и изменения, а переработанную схему распространять на тех же или совместимых условиях.
+
+Оригинальный код интерфейса SciTopus можно использовать и изменять, указав SciTopus как автора и добавив ссылку на этот репозиторий. Условия сторонних материалов сохраняются; у некоторых пояснений и иллюстраций могут быть дополнительные ограничения. Подробности — в [лицензии](LICENSE.md) и [уведомлениях](THIRD_PARTY_NOTICES.md).
